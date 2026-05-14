@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "gtsncore",
+  "version": "${version}",
+  "name": "GTSNCore",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "org.jiuyue.gtsncore.fabric.GTSNCoreFabric"
+    ]
+  },
+  "mixins": [
+    "gtsncore.mixins.json",
+    "gtsncore-common.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": ">=1.20.1"
+  }
+}

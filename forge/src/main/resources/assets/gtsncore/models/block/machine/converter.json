@@ -1,0 +1,13 @@
+{
+  "parent": "gtceu:block/machine/template/sided/sided",
+  "textures": {
+    "bottom": "gtsncore:block/machines/converter/bottom",
+    "top": "gtsncore:block/machines/converter/top",
+    "side": "gtsncore:block/machines/converter/side",
+    "overlay_front": "gtsncore:block/machines/converter/overlay_front",
+    "overlay_back": "gtsncore:block/machines/converter/side",
+    "overlay_top": "gtsncore:block/machines/converter/top",
+    "overlay_bottom": "gtsncore:block/machines/converter/bottom",
+    "overlay_side": "gtsncore:block/machines/converter/side"
+  }
+}
